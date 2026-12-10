@@ -10,23 +10,23 @@ class Luacad < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ad-si/LuaCAD/releases/download/v1.2.1/luacad-1.2.1-aarch64-apple-darwin.tar.gz"
-      sha256 "39fd96e30306e4db3437e8e5885789cbe8e9a601178fe0ea02009bccceac5291"
+      url "https://github.com/ad-si/LuaCAD/releases/download/v1.3.0/luacad-1.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "b4af74826cec651bb310cea690c4bb21c63ed280bb0640a6ae0407fadf310877"
     end
     on_intel do
-      url "https://github.com/ad-si/LuaCAD/releases/download/v1.2.1/luacad-1.2.1-x86_64-apple-darwin.tar.gz"
-      sha256 "d65c0e0f69bff92bc3fd90c5feb772cbb6d9933fc571e76b719a72e17880ef92"
+      url "https://github.com/ad-si/LuaCAD/releases/download/v1.3.0/luacad-1.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "8a04e925663e44e92ddefe50811fca60a28bb383306c66e137a90fb2e1eac00c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ad-si/LuaCAD/releases/download/v1.2.1/luacad-1.2.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "06ac6dc6fbcb5c9e751e181be4093c862b018b81c2067d12d43ac19adcf2d87a"
+      url "https://github.com/ad-si/LuaCAD/releases/download/v1.3.0/luacad-1.3.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "952d3354bd88efa35b0ad951c5fe3bc5870641f3472b6f44489971b6677924a8"
     end
     on_intel do
-      url "https://github.com/ad-si/LuaCAD/releases/download/v1.2.1/luacad-1.2.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6264041dbfc2aabb0d59f90ecf8176dfbf020b7ca11baccfb073b8f97c516220"
+      url "https://github.com/ad-si/LuaCAD/releases/download/v1.3.0/luacad-1.3.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "929b9d1d2d0ad759af439f53e25c039e9319df6aad3b46a2e08f14e37e1dfd32"
     end
   end
 
